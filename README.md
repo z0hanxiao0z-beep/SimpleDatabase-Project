@@ -10,7 +10,7 @@
 - draw.io لرسم ERD
 
 ## هيكل القاعدة
-3 جداول: equipment, technicians, requests (انظر ERD.png)
+3 جداول: equipment, technicians, requests
 <img width="732" height="798" alt="maintenance_system_erd" src="https://github.com/user-attachments/assets/37315996-3e91-4ac8-a3d6-31a75ac3ae6a" />
 
 
